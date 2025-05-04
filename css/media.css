@@ -1,0 +1,217 @@
+/* Media Queries for Responsiveness */
+
+/* Tablets and Small Laptops (768px - 1024px) */
+@media (max-width: 1024px) {
+  .container {
+    width: 90%;
+    margin: 30px auto;
+  }
+
+  .navbar {
+    width: 90%;
+  }
+
+  .sec-1 .container {
+    justify-content: center;
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+  }
+
+  .sec-1 .content{
+    width: 100%;
+    
+  }
+  .sec-1 .img {
+    width: 70%;
+    margin-bottom: 20px;
+  }
+  .content .btns {
+    display: flex;
+    gap: 2.5rem;
+    justify-content: center;
+  }
+  .sec-2 .cards {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .sec-2 .cards .card {
+    width: calc(50% - 30px);
+    margin-bottom: 30px;
+  }
+  .meal .content p{
+    font-size: 13px;
+  }
+  .imgs {
+    grid-template-areas:
+      "pizza steack"
+      "pizza steack"
+      "burger steack"
+      "burger steack"
+      "pizza-slice steack"
+      "pizza-slice chiken"
+      "pizza-slice chiken"
+      "pizza-slice kofta"
+      "omlatte kofta"
+      "omlatte kofta"
+      "omlatte .";
+    gap: 15px;
+    margin: 30px auto;
+  }
+
+  .sec-5 .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .left,
+  .middle,
+  .right {
+    width: 80%;
+    margin-bottom: 30px;
+  }
+
+  .middle .subscribe {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .middle .subscribe input {
+    width: 100%;
+  }
+  .navbar .links ul {
+    display: none;
+  }
+  .navbar .icon22 {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  .navbar .icon22 a .fa-bars{
+    display: flex;
+    
+}
+}
+
+/* Mobile Devices (up to 767px) */
+@media (max-width: 767px) {
+  .navbar {
+    padding: 15px 5px;
+  }
+  
+  
+  
+  .navbar .links ul li {
+    padding: 10px 0;
+  }
+
+
+  .sec-1 .img {
+    width: 70%;
+    margin-bottom: 20px;
+  }
+
+  .content .btns {
+    display: flex;
+    gap: 2.5rem;
+    justify-content: center;
+  }
+  .sec-1 .content h2 {
+    font-size: 40px;
+  }
+
+  .sec-1 .content p {
+    font-size: 14px;
+  }
+
+  .sec-1 .img {
+    width: 100%;
+  }
+
+  .sec-2 .cards .card {
+    width: 100%;
+  }
+
+  .imgs {
+    grid-template-areas:
+      "pizza"
+      "steack"
+      "burger"
+      "pizza-slice"
+      "chiken"
+      "kofta"
+      "omlatte";
+    gap: 10px;
+    margin: 20px auto;
+  }
+
+  .sec-4 .icons {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .sec-5 .container {
+    padding: 20px 5px;
+  }
+
+  .left,
+  .middle,
+  .right {
+    width: 100%;
+  }
+
+  .middle ul li {
+    width: 100%;
+  }
+}
+
+/* Small Mobile Devices (up to 480px) */
+@media (max-width: 480px) {
+  .sec-1 .content h2 {
+    font-size: 30px;
+  }
+
+  .sec-1 .content p {
+    font-size: 12px;
+  }
+
+  .content .btns {
+    display: flex;
+    gap: 2.5rem;
+    justify-content: center;
+  }
+
+  .sec-2 h2 {
+    font-size: 14px;
+  }
+
+  .sec-2 .chef {
+    font-size: 40px;
+  }
+
+  .sec-3 h2 {
+    font-size: 14px;
+  }
+
+  .sec-3 .gallery {
+    font-size: 40px;
+  }
+
+  .sec-4 h2 {
+    font-size: 14px;
+  }
+
+  .sec-4 .contact {
+    font-size: 40px;
+  }
+
+  .sec-5 .icon77 h1 {
+    font-size: 24px;
+  }
+
+  .sec-5 .icon77 p {
+    font-size: 14px;
+  }
+}
