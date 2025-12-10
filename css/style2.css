@@ -448,7 +448,6 @@ img {
 .meal::after {
   content: "";
   position: absolute;
-  top: 600px;
   right: 0;
   left: 0;
   bottom: 0;
